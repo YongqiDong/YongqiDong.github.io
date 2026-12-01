@@ -78,6 +78,23 @@ author_profile: true
     scroll-margin-top: 1rem;
   }
 
+  .research-section ~ .research-section {
+    position: relative;
+    margin-top: 2rem;
+    padding-top: 0.9rem;
+    border-top: 1px solid #d5e4e9;
+  }
+
+  .research-section ~ .research-section::before {
+    position: absolute;
+    top: -2px;
+    left: 0;
+    width: 2.25rem;
+    border-top: 3px solid #427c8e;
+    border-radius: 2px;
+    content: "";
+  }
+
   .research-section .fas {
     margin-right: 0.3em;
     color: #276779;
@@ -296,7 +313,7 @@ Comparison model performance results under different settings<br/><br/><br/>
 <img src="{{ '/images/DAE_Semi_ML_Framework.jpg' | relative_url }}" alt="Deep autoencoder-based semi-supervised anomaly detection framework" width="809" loading="lazy" decoding="async"><br/>
 Framework of deep autoencoder based semi-supervised method<br/><br/>
 <img src="{{ '/images/CAN_AnomalyDetectionResults.png' | relative_url }}" alt="Comparison of in-vehicle CAN anomaly detection results" width="809" loading="lazy" decoding="async"><br/>
-CAN Bus data anomaly detection results: model performance comparison<br/><br/>
+CAN Bus data anomaly detection results: model performance comparison
 </div>
 
 
@@ -327,7 +344,6 @@ Illustration of the DRL MDP system framework
 <img src="{{ '/images/DRL-Roundabout.png' | relative_url }}" alt="Deep reinforcement learning architecture for driving through roundabouts" width="909" loading="lazy" decoding="async"><br/>
 The overall architecture of DRL for automated driving through roundabouts
 </div>
-<br/>
 
 ## <i class="fas fa-chart-line fa-fw" aria-hidden="true"></i> Shared Mobility Analytics
 {: #big-data-analytics-for-spatial-temporal-pattern-mining-in-shared-mobility .research-section }
