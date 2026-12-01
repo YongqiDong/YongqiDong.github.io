@@ -82,15 +82,15 @@ author_profile: true
     position: relative;
     margin-top: 2rem;
     padding-top: 0.9rem;
-    border-top: 1px solid #d5e4e9;
+    border-top: 2px solid #8eabb7;
   }
 
   .research-section ~ .research-section::before {
     position: absolute;
-    top: -2px;
+    top: -3px;
     left: 0;
     width: 2.25rem;
-    border-top: 3px solid #427c8e;
+    border-top: 4px solid #276779;
     border-radius: 2px;
     content: "";
   }
@@ -99,6 +99,12 @@ author_profile: true
     margin-right: 0.3em;
     color: #276779;
     font-size: 0.82em;
+  }
+
+  .research-paper-title {
+    display: list-item;
+    list-style: disc outside;
+    margin-inline-start: 40px;
   }
 </style>
 
@@ -146,6 +152,7 @@ My ultimate goal is to employ artificial intelligence and interdisciplinary rese
 My recent work examines what automated vehicles can learn about a road scene, how that information informs trajectory selection, and how we can test which internal features influence their plans.
 
 ### Interpreting Driving World Models with Spatial Block-Sparse Features
+{: .research-paper-title }
 
 We developed **Spatial Block-Sparse Featurisers (spatialBSF)** to recover features that extend across neighbouring tokens in a driving world model. The **Ego-centric Attributed Road Scene Graph (EARS-Graph)** links these features to road entities, their states, and their relationships. In NAVSIM experiments with three frozen driving world models, spatialBSF achieved the highest mean activation reconstruction fidelity among the evaluated methods. In two selected SimWAM fitting scenes, targeted feature edits changed the planned trajectories and prevented simulated at-fault collisions.
 
@@ -166,6 +173,7 @@ We developed **Spatial Block-Sparse Featurisers (spatialBSF)** to recover featur
 </figure>
 
 ### RiskWorld: Risk-Aware World Modeling with Flow-Guided Occupancy Evolution for Selective Trajectory Planning in Automated Driving
+{: .research-paper-title }
 
 **RiskWorld** fuses driving risk fields and traffic participants’ motion histories with bird’s-eye-view camera features. It predicts how occupancy evolves and reuses a single forecast to evaluate multiple candidate trajectories. The planner changes its initial choice only when the forecast adds risk beyond the current-state reference and an alternative meets the replacement criteria. In open-loop nuScenes experiments, RiskWorld achieved the lowest 3-second collision rate among the compared methods (0.14%).
 
@@ -187,6 +195,7 @@ We developed **Spatial Block-Sparse Featurisers (spatialBSF)** to recover featur
 </figure>
 
 ### Residual-Guided Lightweight Reinforcement Learning for Risk-Aware Trajectory Selection with a Frozen World Model
+{: .research-paper-title }
 
 This follow-up learns to select trajectories while keeping RiskWorld frozen. During training, proximal policy optimization uses bounded trajectory perturbations to obtain feedback from nearby alternatives. At inference, an **11,725-parameter ranking network** combines learned preferences with predicted risk to choose an original candidate. In open-loop evaluation on the nuScenes validation set, the selector reduced average L2 trajectory error by **3.99%** relative to RiskWorld.
 
@@ -200,6 +209,7 @@ This follow-up learns to select trajectories while keeping RiskWorld frozen. Dur
 </figure>
 
 ### Semantic Prism: Generative Segmentation with an Explicit Semantic-Image Interface
+{: .research-paper-title }
 
 **Semantic Prism** converts a generated colour image into pixel-level road-scene labels using a fixed set of class colours. **Hierarchical Generator Evidence Alignment (HGEA)** then refines the segmentation using visual features from several layers of the generator. Semantic Prism achieved **72.07% mean IoU** on Cityscapes validation. On ACDC, without adapting the segmentation model to the target domain, **Contextual Interface Hierarchy Disagreement (C-IHD)** improved the area under the precision–recall curve for pixel-error detection from **0.6580 to 0.7557**.
 
