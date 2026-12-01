@@ -59,6 +59,8 @@ For more information, please refer to my [CV](https://yongqidong.github.io/files
 
 News 
 ======
+- **12/2026**: 🎉 I am happy to share that our paper, “[Interpreting Driving World Models with Spatial Block-Sparse Features
+](https://doi.org/10.48550/arXiv.2611.41523)”, is now available as an **[arXiv preprint](https://doi.org/10.48550/arXiv.2611.41523)**. The paper investigates mechanistic interpretability for driving world models using **spatialBSF** and **EARS-Graph**, examining how learned features represent road entities, attributes, and relationships, and evaluating both activation reconstruction and semantic interpretability. [Project page](PROJECT_URL).
 - **10/2026**: 🎉 I am honored and delighted to receive the [2025 Best PhD Thesis Award](https://www.mdpi.com/journal/asi/announcements/18993) ([Sole Recipient](https://www.mdpi.com/journal/asi/awards/3728#:~:text=Winner-,Yongqi%20Dong,-RWTH%20Aachen%20University)) from Applied System Innovation, recognizing the contributions and impact of my doctoral research at Delft University of Technology. 🏆
 - **08/2026**:✈️ Supported by the RWTH Theodore von Kármán Fellowship for Outgoing Scholars, I have commenced a research visit at Monash University, Australia. During this stay, I will collaborate with Professor Hai Vu on topics related to world models for automated driving and risk modelling. 🚗
 - **06/2026**:🎉 I am delighted to share that my proposal for the RWTH Exploratory Research Space (ERS) Start program has been approved and awarded €19,927 in funding. This grant will support my exploratory research on Vision-Language Models (VLMs) for socially compliant automated vehicles in mixed traffic. 🚗
