@@ -230,7 +230,6 @@ This follow-up learns to select trajectories while keeping RiskWorld frozen. Dur
 </figure>
 
 <br/>
-<br/>
 
 ## <i class="fas fa-crosshairs fa-fw" aria-hidden="true"></i> Perception &amp; Anomaly Detection
 {: #deep-learning-for-sensing-and-anomaly-detecting .research-section }
@@ -313,10 +312,10 @@ The model performance regarding different metrics<br/><br/><br/>
   - Introduced and verified Surrogate Safety Measures (SSMs) （2D-TTC) as the prominent input features for enhancing the detection performance
 <div style="text-align: center;">
 <img src="{{ '/images/HELM.png' | relative_url }}" alt="Hierarchical Extreme Learning Machines framework for abnormal driving behaviour detection" width="909" loading="lazy" decoding="async"><br/>
-The framework of HELM-based semi-supervised machine learning method<br/><br/>
+The framework of HELM-based semi-supervised machine learning method<br/>
 
 <img src="{{ '/images/DrivingAnomalyResults.png' | relative_url }}" alt="Abnormal-driving detection performance across settings" width="909" loading="lazy" decoding="async"><br/>
-Comparison model performance results under different settings<br/><br/><br/>
+Comparison model performance results under different settings<br/><br/>
 
 </div>
 
@@ -330,7 +329,6 @@ CAN Bus data anomaly detection results: model performance comparison
 </div>
 
 
-<br/>
 <br/>
 
 ## <i class="fas fa-route fa-fw" aria-hidden="true"></i> Risk-Aware Planning &amp; Control
@@ -360,7 +358,6 @@ Illustration of the DRL MDP system framework
 The overall architecture of DRL for automated driving through roundabouts
 </div>
 
-<br/>
 <br/>
 
 ## <i class="fas fa-chart-line fa-fw" aria-hidden="true"></i> Shared Mobility Analytics
