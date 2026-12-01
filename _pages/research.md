@@ -267,7 +267,7 @@ The architecture of the proposed sequential neural network model with spatial-te
 
 <div style="text-align: center;">
 <img src="{{ '/images/LLAMAS.png' | relative_url }}" alt="Lane-detection predictions on the LLAMAS dataset" width="909" loading="lazy" decoding="async"><br/>
-Lane detection results testing on LLAMAS dataset <br/>
+Lane detection results testing on the LLAMAS dataset <br/>
 </div>
 
 <div style="text-align: right;">
@@ -316,7 +316,7 @@ The model performance regarding different metrics<br/><br/>
   - Introduced and verified Surrogate Safety Measures (SSMs) （2D-TTC) as the prominent input features for enhancing the detection performance
 <div style="text-align: center;">
 <img src="{{ '/images/HELM.png' | relative_url }}" alt="Hierarchical Extreme Learning Machines framework for abnormal driving behaviour detection" width="909" loading="lazy" decoding="async"><br/>
-The framework of HELM-based semi-supervised machine learning method<br/>
+The framework of HELM-based semi-supervised machine learning method<br/><br/>
 
 <img src="{{ '/images/DrivingAnomalyResults.png' | relative_url }}" alt="Abnormal-driving detection performance across settings" width="909" loading="lazy" decoding="async"><br/>
 Comparison model performance results under different settings<br/><br/>
