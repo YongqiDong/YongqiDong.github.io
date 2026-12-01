@@ -307,7 +307,7 @@ The illustration of the Uniform Masking method pipeline for MiM of lane renderin
 The illustration of the BEiT method pipeline for MiM of lane rendering images<br/><br/>
 
 <img src="{{ '/images/LRAnomalyResults.png' | relative_url }}" alt="Lane-rendering anomaly detection results across evaluation metrics" width="909" loading="lazy" decoding="async"><br/>
-The model performance regarding different metrics<br/><br/><br/>
+The model performance regarding different metrics<br/><br/>
 </div>
 
 * <strong class="research-paper-title">Data-driven Semi-supervised Machine Learning with Safety Indicators for Abnormal Driving Behavior Detection</strong> ([Published in TRR](https://doi.org/10.1177/03611981241306752); Accepted by and presented at TRB2024)<br/>
