@@ -229,6 +229,9 @@ This follow-up learns to select trajectories while keeping RiskWorld frozen. Dur
   <figcaption>Segmentation results, observed errors, and pixel-error scores on ACDC under fog, night, rain, and snow.</figcaption>
 </figure>
 
+<br/>
+<br/>
+
 ## <i class="fas fa-crosshairs fa-fw" aria-hidden="true"></i> Perception &amp; Anomaly Detection
 {: #deep-learning-for-sensing-and-anomaly-detecting .research-section }
 **Sensing---Lane Detection as the Case Study**
@@ -327,6 +330,8 @@ CAN Bus data anomaly detection results: model performance comparison
 </div>
 
 
+<br/>
+<br/>
 
 ## <i class="fas fa-route fa-fw" aria-hidden="true"></i> Risk-Aware Planning &amp; Control
 {: #deep-reinforcement-learning-for-controlling-and-decision-making .research-section }
@@ -354,6 +359,9 @@ Illustration of the DRL MDP system framework
 <img src="{{ '/images/DRL-Roundabout.png' | relative_url }}" alt="Deep reinforcement learning architecture for driving through roundabouts" width="909" loading="lazy" decoding="async"><br/>
 The overall architecture of DRL for automated driving through roundabouts
 </div>
+
+<br/>
+<br/>
 
 ## <i class="fas fa-chart-line fa-fw" aria-hidden="true"></i> Shared Mobility Analytics
 {: #big-data-analytics-for-spatial-temporal-pattern-mining-in-shared-mobility .research-section }
