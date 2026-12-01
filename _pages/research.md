@@ -5,16 +5,126 @@ permalink: /research/
 author_profile: true
 ---
 
+<style>
+  .research-nav {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr);
+    gap: 0.65rem;
+    margin: 1.35rem 0 1.6rem;
+  }
+
+  @media (min-width: 48em) {
+    .research-nav {
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+  }
+
+  .research-nav .research-nav__link {
+    display: grid;
+    grid-template-columns: auto minmax(0, 1fr) auto;
+    align-items: center;
+    gap: 0.65rem;
+    padding: 0.65rem 0.75rem;
+    border: 1px solid #d5e4e9;
+    border-radius: 0.5rem;
+    background: #f7fafb;
+    color: #233e4c;
+    text-decoration: none;
+  }
+
+  .research-nav .research-nav__link:hover,
+  .research-nav .research-nav__link:focus-visible {
+    border-color: #427c8e;
+    background: #edf5f7;
+  }
+
+  .research-nav .research-nav__link:focus-visible {
+    outline: 2px solid #2b687b;
+    outline-offset: 3px;
+  }
+
+  .research-nav__icon {
+    display: grid;
+    place-items: center;
+    width: 2.15rem;
+    height: 2.15rem;
+    border-radius: 0.35rem;
+    background: #e4eff3;
+    color: #276779;
+  }
+
+  .research-nav__title,
+  .research-nav__detail {
+    display: block;
+    line-height: 1.35;
+  }
+
+  .research-nav__title {
+    font-weight: 700;
+  }
+
+  .research-nav__detail {
+    margin-top: 0.15rem;
+    color: #4b606a;
+    font-size: 0.78rem;
+  }
+
+  .research-nav__arrow {
+    color: #276779;
+    font-size: 0.7rem;
+  }
+
+  .research-section {
+    scroll-margin-top: 1rem;
+  }
+
+  .research-section .fas {
+    margin-right: 0.3em;
+    color: #276779;
+    font-size: 0.82em;
+  }
+</style>
+
 My ultimate goal is to employ artificial intelligence and interdisciplinary research as tools to shape a better world. For that, I have delved into the transportation domain as the use case. [The essence of transportation is to reconcile the spatio-temporal imbalance in the distribution of matter, information and energy, which is all about time and space](https://www.linkedin.com/pulse/future-autonomous-driving-transportation-science-fiction-yongqi-dong/?trackingId=7Vv1ACfy%2Ftudg0Q5UUXfFA%3D%3D). Thus, I had attached the utmost importance to the spatial-temporal correlations in my research.
 
-My current research centres around three main pillars, i.e., <br/>
-1) **Deep Learning for sensing and anomaly detecting**,<br/>
-2) **Deep Reinforcement Learning for controlling and decision-making**,<br/>
-3) **Big Data Analytics for spatial-temporal pattern mining**.<br/>
+<!-- Use native fragment navigation for these links so the theme's Smooth Scroll plugin preserves shareable URLs. -->
+<nav class="research-nav" aria-label="Research topics">
+  <a class="research-nav__link" href="#recent-research-on-automated-driving" data-ss-opts='{"excludeWithin":[".research-nav"]}'>
+    <span class="research-nav__icon" aria-hidden="true"><i class="fas fa-car fa-fw"></i></span>
+    <span>
+      <span class="research-nav__title">Automated Driving Research Highlights</span>
+      <span class="research-nav__detail">World models, trajectory selection, and segmentation</span>
+    </span>
+    <i class="research-nav__arrow fas fa-chevron-down" aria-hidden="true"></i>
+  </a>
+  <a class="research-nav__link" href="#deep-learning-for-sensing-and-anomaly-detecting" data-ss-opts='{"excludeWithin":[".research-nav"]}'>
+    <span class="research-nav__icon" aria-hidden="true"><i class="fas fa-crosshairs fa-fw"></i></span>
+    <span>
+      <span class="research-nav__title">Perception &amp; Anomaly Detection</span>
+      <span class="research-nav__detail">Lane detection, map quality, and driving anomalies</span>
+    </span>
+    <i class="research-nav__arrow fas fa-chevron-down" aria-hidden="true"></i>
+  </a>
+  <a class="research-nav__link" href="#deep-reinforcement-learning-for-controlling-and-decision-making" data-ss-opts='{"excludeWithin":[".research-nav"]}'>
+    <span class="research-nav__icon" aria-hidden="true"><i class="fas fa-route fa-fw"></i></span>
+    <span>
+      <span class="research-nav__title">Risk-Aware Planning &amp; Control</span>
+      <span class="research-nav__detail">Risk fields, predictive control, and reinforcement learning</span>
+    </span>
+    <i class="research-nav__arrow fas fa-chevron-down" aria-hidden="true"></i>
+  </a>
+  <a class="research-nav__link" href="#big-data-analytics-for-spatial-temporal-pattern-mining-in-shared-mobility" data-ss-opts='{"excludeWithin":[".research-nav"]}'>
+    <span class="research-nav__icon" aria-hidden="true"><i class="fas fa-chart-line fa-fw"></i></span>
+    <span>
+      <span class="research-nav__title">Shared Mobility Analytics</span>
+      <span class="research-nav__detail">Ride-hailing, bike-sharing, and travel patterns</span>
+    </span>
+    <i class="research-nav__arrow fas fa-chevron-down" aria-hidden="true"></i>
+  </a>
+</nav>
 
-[Recent research](#recent-research-on-automated-driving) · [Perception and anomaly detection](#deep-learning-for-sensing-and-anomaly-detecting) · [Planning and control](#deep-reinforcement-learning-for-controlling-and-decision-making) · [Shared mobility](#big-data-analytics-for-spatial-temporal-pattern-mining-in-shared-mobility)
-
-## Recent Research on Automated Driving
+## <i class="fas fa-car fa-fw" aria-hidden="true"></i> Automated Driving Research Highlights
+{: #recent-research-on-automated-driving .research-section }
 
 My recent work examines what automated vehicles can learn about a road scene, how that information informs trajectory selection, and how we can test which internal features influence their plans.
 
@@ -92,7 +202,8 @@ This follow-up learns to select trajectories while keeping RiskWorld frozen. Dur
   <figcaption>Segmentation results, observed errors, and pixel-error scores on ACDC under fog, night, rain, and snow.</figcaption>
 </figure>
 
-## Deep Learning for Sensing and Anomaly Detecting
+## <i class="fas fa-crosshairs fa-fw" aria-hidden="true"></i> Perception &amp; Anomaly Detection
+{: #deep-learning-for-sensing-and-anomaly-detecting .research-section }
 **Sensing---Lane Detection as the Case Study**
 - **_Objective_**: To develop robust spatial-temporal neural network models to tackle lane detection in challenging scenes
 - **_Delivery_**: **Three** research papers, **one patent**, and **one software registration**
@@ -190,7 +301,8 @@ CAN Bus data anomaly detection results: model performance comparison<br/><br/>
 
 
 
-## Deep Reinforcement Learning for Controlling and Decision-making
+## <i class="fas fa-route fa-fw" aria-hidden="true"></i> Risk-Aware Planning &amp; Control
+{: #deep-reinforcement-learning-for-controlling-and-decision-making .research-section }
 
 * **Toward Developing Socially Compliant Automated Vehicles: Advances, Expert Insights, and a Conceptual Framework** ([Published in Communications in Transportation Research](https://doi.org/10.1016/j.commtr.2025.100207), presented at MFTS 2022)
 
@@ -217,7 +329,9 @@ The overall architecture of DRL for automated driving through roundabouts
 </div>
 <br/>
 
-## Big Data Analytics for Spatial-temporal Pattern Mining in Shared Mobility
+## <i class="fas fa-chart-line fa-fw" aria-hidden="true"></i> Shared Mobility Analytics
+{: #big-data-analytics-for-spatial-temporal-pattern-mining-in-shared-mobility .research-section }
+
 * **An Empirical Study on Travel Patterns of Internet Based Ride-Sharing** ([Published in TR_C](https://doi.org/10.1016/j.trc.2017.10.022))<br/>
   - On-demand ride-sharing is quite different from taxi<br/>
   - In Beijing, on the macrocosmic level, on-demand ride-sharing mainly serves as an approach for home-work commuting<br/>
