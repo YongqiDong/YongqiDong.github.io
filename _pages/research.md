@@ -102,6 +102,10 @@ author_profile: true
   }
 
   .research-paper-title {
+    font-size: 1.125em;
+  }
+
+  h3.research-paper-title {
     display: list-item;
     list-style: disc outside;
     margin-inline-start: 40px;
@@ -237,7 +241,7 @@ This follow-up learns to select trajectories while keeping RiskWorld frozen. Dur
 - **_Objective_**: To develop robust spatial-temporal neural network models to tackle lane detection in challenging scenes
 - **_Delivery_**: **Three** research papers, **one patent**, and **one software registration**
 
-* **A Hybrid Spatial-temporal Deep Learning Architecture for Lane Detection** ([Published in CACIE](https://doi.org/10.1111/mice.12829))
+* <strong class="research-paper-title">A Hybrid Spatial-temporal Deep Learning Architecture for Lane Detection</strong> ([Published in CACIE](https://doi.org/10.1111/mice.12829))
 <div style="text-align: center;">
 <img src="{{ '/images/CACIE-ST-NN.png' | relative_url }}" alt="Architecture of the hybrid spatial-temporal lane-detection model" width="909" loading="lazy" decoding="async"><br/>
 The architecture of the proposed hybrid spatial-temporal sequence-to-one spatial-temporal neural network model
@@ -253,7 +257,7 @@ Lane detection results testing on the tvtLANE dataset
 </div>
 
 
-* **Sequential Neural Network Model with Spatial-Temporal Attention Mechanism for Robust Lane Detection Using Multi Continuous Image Frames** (Presented at TRB 2023, [preprint](https://doi.org/10.2139/ssrn.4273506))
+* <strong class="research-paper-title">Sequential Neural Network Model with Spatial-Temporal Attention Mechanism for Robust Lane Detection Using Multi Continuous Image Frames</strong> (Presented at TRB 2023, [preprint](https://doi.org/10.2139/ssrn.4273506))
 
 <div style="text-align: center;">
 <img src="{{ '/images/TRC-ST-Att-VVV369.png' | relative_url }}" alt="Architecture of the spatial-temporal attention model for lane detection" width="909" loading="lazy" decoding="async"><br/>
@@ -274,7 +278,7 @@ Lane detection results testing on tvtLANE test set #2 (12 challenging situations
 </div>
 <br/>
 
-* **Robust Lane Detection through Self Pre-training with Masked Sequential Autoencoders and Fine-tuning with Customized PolyLoss** ([Published in IEEE-T-ITS](https://doi.org/10.1109/TITS.2023.3305015) and [presented at TRB 2023](https://research.tudelft.nl/en/publications/robust-lane-detection-through-self-pre-training-with-masked-seque))
+* <strong class="research-paper-title">Robust Lane Detection through Self Pre-training with Masked Sequential Autoencoders and Fine-tuning with Customized PolyLoss</strong> ([Published in IEEE-T-ITS](https://doi.org/10.1109/TITS.2023.3305015) and [presented at TRB 2023](https://research.tudelft.nl/en/publications/robust-lane-detection-through-self-pre-training-with-masked-seque))
 <div style="text-align: center;">
 <img src="{{ '/images/Self-PreSMAE.png' | relative_url }}" alt="Three-phase pipeline for self-pre-training and fine-tuning a lane detector" width="909" loading="lazy" decoding="async"><br/>
 The framework of the proposed three-phase pipeline
@@ -289,7 +293,7 @@ The framework of the proposed three-phase pipeline
 
 **Anomaly Detection**
 
-* **Intelligent Anomaly Detection for Lane Rendering Using Transformer with Self-Supervised Pre-Training and Customized Fine-Tuning** ([Published in TRR](https://doi.org/10.1177/03611981251333341); Accepted by TRB2024 and CICTP 2023 for presentation)<br/>
+* <strong class="research-paper-title">Intelligent Anomaly Detection for Lane Rendering Using Transformer with Self-Supervised Pre-Training and Customized Fine-Tuning</strong> ([Published in TRR](https://doi.org/10.1177/03611981251333341); Accepted by TRB2024 and CICTP 2023 for presentation)<br/>
   - Objective: To efficiently detect whether there are defects in the rendered generated map data for navigation
   - Developed and implemented a 4-phase pipeline incorporating data pre-processing, self-supervised pre-training with the masked image modelling (MiM) method, customized fine-tuning with cross-entropy loss (or its variants), and post-processing
 <div style="text-align: center;">
@@ -306,7 +310,7 @@ The illustration of the BEiT method pipeline for MiM of lane rendering images<br
 The model performance regarding different metrics<br/><br/><br/>
 </div>
 
-* **Data-driven Semi-supervised Machine Learning with Safety Indicators for Abnormal Driving Behavior Detection** ([Published in TRR](https://doi.org/10.1177/03611981241306752); Accepted by and presented at TRB2024)<br/>
+* <strong class="research-paper-title">Data-driven Semi-supervised Machine Learning with Safety Indicators for Abnormal Driving Behavior Detection</strong> ([Published in TRR](https://doi.org/10.1177/03611981241306752); Accepted by and presented at TRB2024)<br/>
   - Objective: To efficiently detect abnormal driving behaviour using semi-supervised ML with partly labelled data
   - Developed a Hierarchical Extreme Learning Machines (HELM) based semi-supervised ML method
   - Introduced and verified Surrogate Safety Measures (SSMs) （2D-TTC) as the prominent input features for enhancing the detection performance
@@ -320,7 +324,7 @@ Comparison model performance results under different settings<br/><br/>
 </div>
 
 
-* **Comparative Study on Supervised versus Semi-supervised Machine Learning for Anomaly Detection of In-vehicle CAN Network** ([Published in ITSC 2022](https://doi.org/10.1109/ITSC55140.2022.9922235), [Recorded Video Presentation](https://youtu.be/melrgznLXP0))
+* <strong class="research-paper-title">Comparative Study on Supervised versus Semi-supervised Machine Learning for Anomaly Detection of In-vehicle CAN Network</strong> ([Published in ITSC 2022](https://doi.org/10.1109/ITSC55140.2022.9922235), [Recorded Video Presentation](https://youtu.be/melrgznLXP0))
 <div style="text-align: center;">
 <img src="{{ '/images/DAE_Semi_ML_Framework.jpg' | relative_url }}" alt="Deep autoencoder-based semi-supervised anomaly detection framework" width="809" loading="lazy" decoding="async"><br/>
 Framework of deep autoencoder based semi-supervised method<br/><br/>
@@ -334,9 +338,9 @@ CAN Bus data anomaly detection results: model performance comparison
 ## <i class="fas fa-route fa-fw" aria-hidden="true"></i> Risk-Aware Planning &amp; Control
 {: #deep-reinforcement-learning-for-controlling-and-decision-making .research-section }
 
-* **Toward Developing Socially Compliant Automated Vehicles: Advances, Expert Insights, and a Conceptual Framework** ([Published in Communications in Transportation Research](https://doi.org/10.1016/j.commtr.2025.100207), presented at MFTS 2022)
+* <strong class="research-paper-title">Toward Developing Socially Compliant Automated Vehicles: Advances, Expert Insights, and a Conceptual Framework</strong> ([Published in Communications in Transportation Research](https://doi.org/10.1016/j.commtr.2025.100207), presented at MFTS 2022)
 
-* **Social-aware Planning and Control for Automated Vehicles based on Driving Risk Field and Model Predictive Contouring Control: Driving through Roundabouts as a Case Study** ([Published in IEEE SMC 2023](https://doi.org/10.1109/SMC53992.2023.10394462), [Demo video](https://youtu.be/XLpwgmsyg_M))
+* <strong class="research-paper-title">Social-aware Planning and Control for Automated Vehicles based on Driving Risk Field and Model Predictive Contouring Control: Driving through Roundabouts as a Case Study</strong> ([Published in IEEE SMC 2023](https://doi.org/10.1109/SMC53992.2023.10394462), [Demo video](https://youtu.be/XLpwgmsyg_M))
 <div style="text-align: center;">
 <video controls loop playsinline preload="none" width="936" height="521" style="display: block; max-width: 100%; height: auto; margin: 0 auto 0.75em;" aria-label="Social-aware planning and control through a roundabout">
   <source src="{{ '/video/SupplementaryVideo-SMCSocialAwareDrivingThroughRoundabout.mp4' | relative_url }}" type="video/mp4">
@@ -345,14 +349,14 @@ CAN Bus data anomaly detection results: model performance comparison
 Social-aware Planning and Control for Automated Vehicles based on DRF-SVO-MPCC
 </div>
 
-* **Comprehensive Training and Evaluation on Deep Reinforcement Learning for Automated Driving in Various Simulated Driving Maneuvers** ([Published in _the 26th IEEE International Conference on Intelligent Transportation Systems_, ITSC 2023](https://doi.org/10.1109/ITSC57777.2023.10422159))
+* <strong class="research-paper-title">Comprehensive Training and Evaluation on Deep Reinforcement Learning for Automated Driving in Various Simulated Driving Maneuvers</strong> ([Published in _the 26th IEEE International Conference on Intelligent Transportation Systems_, ITSC 2023](https://doi.org/10.1109/ITSC57777.2023.10422159))
 <div style="text-align: center;">
 <img src="{{ '/images/DRL-Comparison.png' | relative_url }}" alt="Markov decision process framework for deep reinforcement learning in automated driving" width="909" loading="lazy" decoding="async"><br/>
 Illustration of the DRL MDP system framework
 </div>
 <br/>
 
-* **Safe, Efficient, Comfort, and Energy-Saving Automated Driving Through Roundabout Based on Deep Reinforcement Learning** ([Published in _the 26th IEEE International Conference on Intelligent Transportation Systems_, ITSC 2023](https://doi.org/10.1109/ITSC57777.2023.10422488))
+* <strong class="research-paper-title">Safe, Efficient, Comfort, and Energy-Saving Automated Driving Through Roundabout Based on Deep Reinforcement Learning</strong> ([Published in _the 26th IEEE International Conference on Intelligent Transportation Systems_, ITSC 2023](https://doi.org/10.1109/ITSC57777.2023.10422488))
 <div style="text-align: center;">
 <img src="{{ '/images/DRL-Roundabout.png' | relative_url }}" alt="Deep reinforcement learning architecture for driving through roundabouts" width="909" loading="lazy" decoding="async"><br/>
 The overall architecture of DRL for automated driving through roundabouts
@@ -363,7 +367,7 @@ The overall architecture of DRL for automated driving through roundabouts
 ## <i class="fas fa-chart-line fa-fw" aria-hidden="true"></i> Shared Mobility Analytics
 {: #big-data-analytics-for-spatial-temporal-pattern-mining-in-shared-mobility .research-section }
 
-* **An Empirical Study on Travel Patterns of Internet Based Ride-Sharing** ([Published in TR_C](https://doi.org/10.1016/j.trc.2017.10.022))<br/>
+* <strong class="research-paper-title">An Empirical Study on Travel Patterns of Internet Based Ride-Sharing</strong> ([Published in TR_C](https://doi.org/10.1016/j.trc.2017.10.022))<br/>
   - On-demand ride-sharing is quite different from taxi<br/>
   - In Beijing, on the macrocosmic level, on-demand ride-sharing mainly serves as an approach for home-work commuting<br/>
   - Internet-based on-demand ride-sharing drivers intend to make longer trips than taxis, and detour further to pick up passengers than hitchhike drivers<br/>
@@ -380,7 +384,7 @@ Dynamic spatial-temporal service patterns
 </div>
 <br/>
 
-* **Revealing Travel Patterns of Sharing-bikes in a Spatial-temporal Manner using Non-negative Matrix Factorization Method** ([Published in CICTP 2018](https://doi.org/10.1061/9780784481523.165))<br/>
+* <strong class="research-paper-title">Revealing Travel Patterns of Sharing-bikes in a Spatial-temporal Manner using Non-negative Matrix Factorization Method</strong> ([Published in CICTP 2018](https://doi.org/10.1061/9780784481523.165))<br/>
   - Sharing bikes provide short-distance travel services around subway stations with three peaks<br/>
   - Bike-sharing could be expressed by three (or five) basis collective patterns which differ from ride-sharing of two collective patterns<br/>
   - The NMF method is more appropriate than PCA in extracting spatial-temporal patterns in transportation research
