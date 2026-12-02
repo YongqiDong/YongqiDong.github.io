@@ -153,7 +153,7 @@ My long-term goal is to use artificial intelligence and interdisciplinary resear
 ## <i class="fas fa-car fa-fw" aria-hidden="true"></i> Automated Driving Research Highlights
 {: #recent-research-on-automated-driving .research-section }
 
-My recent work examines what automated vehicles can learn about a road scene, how that information informs trajectory selection, and how we can test which internal features influence their plans.
+My recent work examines what automated vehicles can learn about a driving scenario, how that information informs trajectory selection, and how we can test which internal features influence their plans and perform corresponding interventions.
 
 ### Interpreting Driving World Models with Spatial Block-Sparse Features
 {: .research-paper-title }
